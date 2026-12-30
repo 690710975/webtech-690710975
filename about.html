@@ -1,18 +1,23 @@
 <!DOCTYPE html>
 <html lang="th">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>เกี่ยวกับฉัน - My Portfolio</title>
+  <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
   <!-- เมนูนำทาง -->
-  <nav>
-    <a href="index.html">หน้าแรก</a> |
-    <a href="about.html">เกี่ยวกับฉัน</a>
-  </nav>
+  <header class="site-header" id="top">
+    <h1 class="logo">เกี่ยวกับฉัน</h1>
+    <nav class="main-nav">
+      <a href="index.html">หน้าแรก</a>
+      <a href="about.html">เกี่ยวกับฉัน</a>
+    </nav>
+  </header>
   <hr>
-  <h1>เกี่ยวกับฉัน</h1>
   <h2>ข้อมูลส่วนตัว</h2>
   <p>
     สวัสดีครับ ผมชื่อ <strong>ปริณวัชญณ์ ชัยรูป</strong><br>
@@ -20,15 +25,30 @@
   </p>
   <h2 id="skills">ทักษะที่กำลังเรียนรู้</h2>
   <p><abbr title="HyperText Markup Language">HTML</abbr> และ
-     <abbr title="Cascading Style Sheets">CSS</abbr></p>
-  
-    <img src="img/SPM.jpg" alt="MEME" width="480" height="360">
+    <abbr title="Cascading Style Sheets">CSS</abbr>
+  </p>
+  <section class="menu" id="meme">
+    <div class="menu-grid">
+      <div class="card">
+        <img class="card-img" src="img/CS.jpg" alt="MEME">
+        <h3 class="card-title">Cat Smirk</h3>
+      </div>
+      <div class="card">
+        <img class="card-img" src="img/SVPM.jpg" alt="MEME">
+        <h3 class="card-title">Hugin</h3>
+        <span class="badge">Hmm</span>
+      </div>
+    </div>
+  </section>
 
   <h2>ลิงก์ที่น่าสนใจ</h2>
-  <p><a href="https://www.w3schools.com" target="_blank" rel="noopener noreferrer">W3Schools</a> &rarr; เว็บเรียนเขียนโค้ด</p>
+  <p><a href="https://www.w3schools.com" target="_blank" rel="noopener noreferrer">W3Schools</a> &rarr;
+    เว็บเรียนเขียนโค้ด</p>
   <p><a href="mailto:somchai@example.com">ส่งอีเมลหาผม</a></p>
-  <hr>
-  <p><small>&copy; 2026 Somchai &hearts;</small></p>
-  <p><a href="#skills">&uarr; กลับไปส่วนทักษะ</a></p>
+  <footer class="site-footer" id="contact">
+    <p><small>&copy; 2026 Somchai &hearts;</small></p>
+    <p><a href="#skills">&uarr; กลับไปส่วนทักษะ</a></p>
+  </footer>
 </body>
+
 </html>
